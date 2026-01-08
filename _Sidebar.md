@@ -5,6 +5,11 @@
 * [**Ubuntu & IDE Setup**](Ubuntu-Setup-and-IDE) ⬅️ *Start here!* 
 
 ### 🟢 Level 1: Basics 
+* **ESP32-S3 Series**
+  * [Dual-Core Hello](ESP32-S3-Dual-Core-Hello)
+  * [Interrupts & Sleep](Interrupts-and-Sleep)
+* **SAMD21 Series**
+  * [GPIO Basics](SAMD21-Basics)
 * [SAMD21 Fundamentals](https://www.google.com/search?q=SAMD21-Basics) 
 * [ESP32-S3 Getting Started](https://www.google.com/search?q=ESP32-S3-Basics) 
 * [Standard Built-in Features](https://www.google.com/search?q=Built-in-Features) 
