@@ -2,7 +2,7 @@
  
 Welcome to the central hub for mastering the **Seeed Studio XIAO** series. Whether you are holding the tiny but mighty **SAMD21** or the dual-core powerhouse **ESP32-S3 Sense**, this repository is designed to take you from your first sketch to a fully integrated **IoT Home Automation** solution. 
 
-📊 Project Health & Status
+### 📊 Project Health & Status
 
 <p align="left"> <img src="[https://img.shields.io/badge/Build-Passing-brightgreen.svg](https://www.google.com/search?q=https://img.shields.io/badge/Build-Passing-brightgreen.svg)" alt="Build Passing"> <img src="[https://img.shields.io/badge/Documentation-100%25-blue.svg](https://www.google.com/search?q=https://img.shields.io/badge/Documentation-100%2525-blue.svg)" alt="Documentation 100%"> <img src="[https://img.shields.io/badge/Community-Active-orange.svg](https://www.google.com/search?q=https://img.shields.io/badge/Community-Active-orange.svg)" alt="Community Active"> <img src="[https://img.shields.io/badge/Hardware-XIAO_S3-blueviolet.svg](https://www.google.com/search?q=https://img.shields.io/badge/Hardware-XIAO_S3-blueviolet.svg)" alt="Hardware XIAO S3"> </p> 
 
