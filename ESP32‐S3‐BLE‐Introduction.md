@@ -74,5 +74,7 @@ BLE uses a hierarchy called **GATT** (Generic Attribute Profile). Think of it li
 * **Service**: A specific drawer (e.g., "Environmental Sensing").
 * **Characteristic**: A specific folder inside the drawer (e.g., "Temperature Data").
 
+### 🚀 Pro-Tip: UUIDs
 
+The long strings of numbers (UUIDs) in the code are like _Digital Fingerprints_. If you want to create your own unique service, you can generate a new one at [uuidgenerator.net](https://www.uuidgenerator.net/). 
 
