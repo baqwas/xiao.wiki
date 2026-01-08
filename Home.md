@@ -27,17 +27,20 @@ Expansion | [✅ 14 Pins](https://www.google.com/search?q=SAMD21-Basics) | [✅ 
 ## 🚀 The Learning Path 
 
 Our curriculum is built on the principle of **Modular Growth**. We don't just give you code; we teach you how the hardware thinks.
-1. 🏁 Level One: The Fundamentals 
+### 1. 🏁 Level One: The Fundamentals 
+
 Start here if you are new to the XIAO form factor. We examine the built-in features that make these boards unique. 
 * [XIAO SAMD21 Basics](https://www.google.com/search?q=SAMD21-Basics): Understanding the classic M0+ architecture
 * [ESP32-S3 First Steps](https://www.google.com/search?q=ESP32-S3-Basics): Setting up Wi-Fi and managing dual cores 
 * [Onboard Peripherals](https://www.google.com/search?q=Built-in-Features): Mastering the User LEDs, Boot buttons, and Battery charging circuits. 
-2. 👁️ Level Two: Multimedia & Sensing 
+### 2. 👁️ Level Two: Multimedia & Sensing 
+
 Using the specialized features of the Sense and Plus variants. 
 * [The Vision Module](https://www.google.com/search?q=Intrusion-Monitor): Capturing and storing images using the OV2640. 
 * [Acoustic Intelligence](https://www.google.com/search?q=Voice-Recorder): Using PDM Microphones for sound-triggered events. 
 * [Expansion Boards](https://www.google.com/search?q=S3-Plus-IO): Leveraging extra GPIOs on the S3 Plus for complex sensors. 
-3. ☁️ Level Three: Integrated IoT Solutions 
+### 3. ☁️ Level Three: Integrated IoT Solutions 
+
 The final stage where we connect your XIAO to the world. 
 * [IoT Gateway & MQTT](https://www.google.com/search?q=IoT-Gateway): Sending real-time alerts to your Ubuntu-based Home Broker
 * [Deep Sleep Optimization](https://www.google.com/search?q=Deep-Sleep-Integration): Making your Home Automation sensors run for months on a single battery 
