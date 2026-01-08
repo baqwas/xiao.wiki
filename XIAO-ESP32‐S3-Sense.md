@@ -15,8 +15,6 @@ D5 | I2C SCL | Analog In (A5) | None
 D6 | TX (Serial) | Analog In (A6) | None
 D7 | RX (Serial) | Analog In (A7) | None
 D8 | SCK (SPI) | Digital I/O | Used by SD Card
-
-[[Hardware Setup]]
 D9 | MISO (SPI) | Digital I/O | Used by SD Card
 D10 | MOSI (SPI) | Digital I/O | Used by SD Card 
 ## 📷 Built-in Peripherals (Sense Board) 
@@ -36,3 +34,5 @@ These peripherals are pre-wired. You do not need external jumper wires to use th
 1. **The Antenna**: Always connect the included U.FL antenna before using Wi-Fi or Bluetooth. Running the radio without an antenna can, in rare cases, damage the chip. 
 2. **The Connector**: Be very gentle with the tiny ribbon cable connecting the camera to the Sense board. It is fragile! 
 3. **The "Sense" Header**: Ensure the pins between the two boards are perfectly aligned before pressing them together.
+
+[[Hardware Setup]]
