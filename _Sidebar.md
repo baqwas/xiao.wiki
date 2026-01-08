@@ -24,7 +24,7 @@
 
 🤝 Project Meta 
 * [Contribution Guide](https://www.google.com/search?q=Contribution-Guide) 
-* [Security (Secrets.h)](https://www.google.com/search?q=Security-Protocols) 
+* [Security (secrets.h)](https://www.google.com/search?q=Security-Protocols) 
 * [Report an Issue](https://www.google.com/search?q=https://github.com/baqwas/xiao/issues) 
 
 
