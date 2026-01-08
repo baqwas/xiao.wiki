@@ -1,6 +1,9 @@
 📑 Navigation
 🏠 [Home](https://www.google.com/search?q=Home) 
 
+### 🚀 Setup 
+* [**Ubuntu & IDE Setup**](Ubuntu-Setup-and-IDE) ⬅️ *Start here!* 
+
 🟢 Level 1: Basics 
 * [SAMD21 Fundamentals](https://www.google.com/search?q=SAMD21-Basics) 
 * [ESP32-S3 Getting Started](https://www.google.com/search?q=ESP32-S3-Basics) 
