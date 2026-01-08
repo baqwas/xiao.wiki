@@ -1,4 +1,5 @@
 🏠 Welcome to the Wiki for developers interested in Seeed XIAO Ecosystem 
+ 
 Welcome to the central hub for mastering the **Seeed Studio XIAO** series. Whether you are holding the tiny but mighty **SAMD21** or the dual-core powerhouse **ESP32-S3 Sense**, this repository is designed to take you from your first sketch to a fully integrated **IoT Home Automation** solution. 
 
 📊 Project Health & Status
