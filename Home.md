@@ -1,6 +1,19 @@
 🏠 Welcome to the Wiki for developers interested in Seeed XIAO Ecosystem 
 Welcome to the central hub for mastering the **Seeed Studio XIAO** series. Whether you are holding the tiny but mighty **SAMD21** or the dual-core powerhouse **ESP32-S3 Sense**, this repository is designed to take you from your first sketch to a fully integrated **IoT Home Automation** solution. 
 
+### 🚀 Interactive Hardware & Exercise Matrix 
+If you are a returning user, find your board below and click a **linked feature** to jump straight to the relevant exercise or documentation for a quick selection: 
+
+Feature | SAMD21 | ESP32-S3 | S3 Sense | S3 Plus
+-- | -- | -- | -- | --
+Connectivity | ❌ | [✅ Wi-Fi](https://www.google.com/search?q=IoT-Gateway) |  [✅ Wi-Fi](https://www.google.com/search?q=IoT-Gateway)	| [✅ Wi-Fi](https://www.google.com/search?q=IoT-Gateway) 
+Basic I/O | [✅ Basics](https://www.google.com/search?q=Built-in-Features) | [✅ Basics](https://www.google.com/search?q=Built-in-Features) | [✅ Basics](https://www.google.com/search?q=Built-in-Features) | [✅ Basics](https://www.google.com/search?q=Built-in-Features) 
+Vision | ❌ | ❌ | [✅ Camera](https://www.google.com/search?q=Intrusion-Monitor) | ❌ 
+Audio | ❌ | ❌ | [✅ Mic](https://www.google.com/search?q=Voice-Recorder) | ❌ 
+Storage | ❌ | ❌ | [✅ SD Slot](https://www.google.com/search?q=SD-Card-Logic) | ❌ 
+Automation | [✅ Sleep](https://www.google.com/search?q=Deep-Sleep-Integration) | [✅ Sleep](https://www.google.com/search?q=Deep-Sleep-Integration) | [✅ Sleep](https://www.google.com/search?q=Deep-Sleep-Integration) | [✅ Sleep](https://www.google.com/search?q=Deep-Sleep-Integration) 
+Expansion | [✅ 14 Pins](https://www.google.com/search?q=SAMD21-Basics) | [✅ 11 Pins](https://www.google.com/search?q=ESP32-S3-Basics)	| [✅ 11 Pins](https://www.google.com/search?q=S3-Sense-Basics) | [✅ 40 Pins](https://www.google.com/search?q=S3-Plus-IO) 
+
 ## 🚀 The Learning Path 
 
 Our curriculum is built on the principle of **Modular Growth**. We don't just give you code; we teach you how the hardware thinks.
@@ -37,20 +50,6 @@ This is a living repository! If you have optimized a sketch or found a new way t
 
 ### 💡 Getting Started Right Now 
 If you have an **ESP32-S3 Sense** in your hand, we recommend starting with the [Stepwise Refinement Documentation](https://www.google.com/search?q=Stepwise-Refinement) to see how we structure our professional IoT code. 
-
-### 🚀 XIAO Hardware Compatibility Matrix 
-This table helps you choose the right exercise for your specific board. Each feature is matched to the board's native capabilities. 
-
-Feature | SAMD21 | ESP32-S3 | S3 Sense | S3 Plus
--- | -- | -- | -- | --
-Connectivity | ❌ | [✅ Wi-Fi](https://www.google.com/search?q=IoT-Gateway) |  [✅ Wi-Fi](https://www.google.com/search?q=IoT-Gateway)	| [✅ Wi-Fi](https://www.google.com/search?q=IoT-Gateway) 
-Basic I/O | [✅ Basics](https://www.google.com/search?q=Built-in-Features) | [✅ Basics](https://www.google.com/search?q=Built-in-Features) | [✅ Basics](https://www.google.com/search?q=Built-in-Features) | [✅ Basics](https://www.google.com/search?q=Built-in-Features) 
-Vision | ❌ | ❌ | [✅ Camera](https://www.google.com/search?q=Intrusion-Monitor) | ❌ 
-Audio | ❌ | ❌ | [✅ Mic](https://www.google.com/search?q=Voice-Recorder) | ❌ 
-Storage | ❌ | ❌ | [✅ SD Slot](https://www.google.com/search?q=SD-Card-Logic) | ❌ 
-Automation | [✅ Sleep](https://www.google.com/search?q=Deep-Sleep-Integration) | [✅ Sleep](https://www.google.com/search?q=Deep-Sleep-Integration) | [✅ Sleep](https://www.google.com/search?q=Deep-Sleep-Integration) | [✅ Sleep](https://www.google.com/search?q=Deep-Sleep-Integration) 
-Expansion | [✅ 14 Pins](https://www.google.com/search?q=SAMD21-Basics) | [✅ 11 Pins](https://www.google.com/search?q=ESP32-S3-Basics)	| [✅ 11 Pins](https://www.google.com/search?q=S3-Sense-Basics) | [✅ 40 Pins](https://www.google.com/search?q=S3-Plus-IO) 
-
 
 
 
