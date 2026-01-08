@@ -2,6 +2,7 @@
 Welcome to the central hub for mastering the **Seeed Studio XIAO** series. Whether you are holding the tiny but mighty **SAMD21** or the dual-core powerhouse **ESP32-S3 Sense**, this repository is designed to take you from your first sketch to a fully integrated **IoT Home Automation** solution. 
 
 🚀 The Learning Path 
+
 Our curriculum is built on the principle of **Modular Growth**. We don't just give you code; we teach you how the hardware thinks.
 1. 🏁 Level One: The Fundamentals 
 Start here if you are new to the XIAO form factor. We examine the built-in features that make these boards unique. 
