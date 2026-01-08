@@ -23,12 +23,34 @@ By the end of this exercise, you will be able to:
 
 The following estimates are based on a standard **300mAh LiPo battery** (a common size for small XIAO projects). 
 
-Mode | Current Draw | Estimated Runtime
+### 🔋 Battery Longevity Visualizer
+
+Based on a 300mAh LiPo Battery
+
+Active Mode (Wi-Fi + Camera) [████████████████████] 1.5 Hours
+
+    ⚠️ High drain: Requires constant power or large battery.
+
+Active Mode (Standard) [████████░░░░░░░░░░░░] 4 Hours
+
+    🔋 Typical for simple handheld tasks.
+
+Light Sleep [█░░░░░░░░░░░░░░░░░░░] 5 Days
+
+    ⏳ Good for sensors that check-in frequently.
+
+Deep Sleep [░░░░░░░░░░░░░░░░░░░░] 1+ Year
+
+    ✨ Project Goal: Virtually zero drain. Ideal for long-term deployment.
+
+📊 Power Consumption Chart (Comparison)### 
+
+State | Current (mA) | Visual Scale of Drain
 -- | -- | --
-**Active (Wi-Fi On)** | ~80mA - 120mA | ~2.5 to 4 Hours
-**Active (Camera Streaming)** | ~150mA - 200mA | ~1.5 Hours
-**Light Sleep** | ~2mA - 4mA | ~3 to 5 Days
-**Deep Sleep** | ~10µA - 50µA | ~1 to 2 Years
+Camera Active | 200 mA | ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ (MAX)
+Wi-Fi Active | 80 mA | ▓▓▓▓▓▓▓▓░░░░░░░░░░░░
+CPU Only | 20 mA | ▓▓░░░░░░░░░░░░░░░░░░
+Deep Sleep | 0.01 mA | ░░░░░░░░░░░░░░░░░░░░ (MIN)
 
 [!NOTE] **Real-World Impact**: In "Always On" mode, your project is a desk toy that must stay plugged in. In "Deep Sleep" mode, your project becomes a **deployable** sensor that you can stick to a wall and forget about for months.
 
