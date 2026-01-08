@@ -4,28 +4,28 @@
 ### 🚀 Setup 
 * [**Ubuntu & IDE Setup**](Ubuntu-Setup-and-IDE) ⬅️ *Start here!* 
 
-🟢 Level 1: Basics 
+### 🟢 Level 1: Basics 
 * [SAMD21 Fundamentals](https://www.google.com/search?q=SAMD21-Basics) 
 * [ESP32-S3 Getting Started](https://www.google.com/search?q=ESP32-S3-Basics) 
 * [Standard Built-in Features](https://www.google.com/search?q=Built-in-Features) 
 
-🟡 Level 2: Multimedia 
+### 🟡 Level 2: Multimedia 
 * [Vision: Intrusion Monitor](https://www.google.com/search?q=Intrusion-Monitor) 
 * [Audio: Voice Recorder](https://www.google.com/search?q=Voice-Recorder) 
 * [Storage: SD Card Logic](https://www.google.com/search?q=SD-Card-Logic) 
 * [Expansion: S3 Plus I/O](https://www.google.com/search?q=S3-Plus-IO) 
 
-🔴 Level 3: IoT & Automation 
+### 🔴 Level 3: IoT & Automation 
 * [Deep Sleep & Power Management](https://www.google.com/search?q=Deep-Sleep-Integration) 
 * [MQTT Gateway (LAN Alerting)](https://www.google.com/search?q=IoT-Gateway) 
 * [Home Automation Solutions](https://www.google.com/search?q=Home-Automation) 
 
-📖 Documentation Standards 
+### 📖 Documentation Standards 
 * [Stepwise Refinement](https://www.google.com/search?q=Stepwise-Refinement) 
 * [Pin Mapping (Headers)](https://www.google.com/search?q=Header-File-Support) 
 * [Architecture Report](https://www.google.com/search?q=Architecture-Report) 
 
-🤝 Project Meta 
+### 🤝 Project Meta 
 * [Contribution Guide](https://www.google.com/search?q=Contribution-Guide) 
 * [Security (secrets.h)](https://www.google.com/search?q=Security-Protocols) 
 * [Report an Issue](https://www.google.com/search?q=https://github.com/baqwas/xiao/issues) 
