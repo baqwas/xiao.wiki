@@ -15,6 +15,7 @@
 * [Standard Built-in Features](https://www.google.com/search?q=Built-in-Features) 
 
 ### 🟡 Level 2: Multimedia 
+* [**Camera Web Server**](ESP32-S3-Camera-WebServer)
 * [Vision: Intrusion Monitor](https://www.google.com/search?q=Intrusion-Monitor) 
 * [Audio: Voice Recorder](https://www.google.com/search?q=Voice-Recorder) 
 * [Storage: SD Card Logic](https://www.google.com/search?q=SD-Card-Logic) 
