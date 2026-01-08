@@ -1,7 +1,7 @@
 # Introduction
 The SD Card Data Logger is the foundation for many advanced projects like weather stations, GPS trackers, and security monitors. This solution demonstrates how to create a file, write timestamps or sensor data to it, and ensure the data is saved safely.
 # How It Works
-The process of "logging" can be broken down into four distinct stages:
+The process of _logging_ can be broken down into four distinct stages:
 1. The **Handshake** (Initialization): The XIAO wakes up and talks to the SD card. It checks if the card is there and if it’s formatted correctly (FAT32).
 2. The **Search** (Directory Check): The code looks for a folder called `/data_logs`. If it doesn't exist, the XIAO "builds" it using the `mkdir` command.
 3. The **Entry** (File Writing): The XIAO opens a file (e.g., boot.txt). It adds a piece of information and—crucially—closes the file to "lock" the data in.
