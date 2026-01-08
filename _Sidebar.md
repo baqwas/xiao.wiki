@@ -1,12 +1,12 @@
 📑 Navigation
-🏠 [Home](https://www.google.com/search?q=Home) 
+🏠 [Home](https://github.com/baqwas/xiao/wiki/) 
 
 ### 🚀 Setup 
 * [**Ubuntu & IDE Setup**](Ubuntu-Setup-and-IDE) ⬅️ *Start here!* 
 
 ### 🟢 Level 1: Basics 
 * **ESP32-S3 Series**
-  * [Dual-Core Hello](ESP32-S3-Dual-Core-Hello)
+  * [Dual-Core Hello](ESP32 S3 Dual Core Hello)
   * [Interrupts & Sleep](Interrupts-and-Sleep)
 * **SAMD21 Series**
   * [GPIO Basics](SAMD21-Basics)
