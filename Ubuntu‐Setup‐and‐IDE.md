@@ -1,8 +1,9 @@
-🛠️ Getting Started: Ubuntu & Arduino IDE
+## 🛠️ Getting Started: Ubuntu & Arduino IDE
 
 To develop for the **XIAO ESP32-S3** and **SAMD21** series on Ubuntu, follow this stepwise configuration. This ensures your system can communicate with the hardware and compile code efficiently. 
 
 1. Install Arduino IDE 
+
 We recommend using the latest stable version (2.3.x or newer). 
    1. Download the AppImage from the [Arduino Software page](https://www.arduino.cc/en/software). 
    2. Open your terminal and make the file executable: 
@@ -14,13 +15,16 @@ chmod +x arduino-ide_2.3.x_Linux_64bit.AppImage
 ./arduino-ide_2.3.x_Linux_64bit.AppImage
 ```
 2. Fix Serial Port Permissions (Crucial) 
+
 By default, Ubuntu restricts access to serial ports (`/dev/ttyACM0` or `/dev/ttyUSB0`). You must add your user to the `dialout` group to upload code. 
    1. Open the terminal and run: 
 ```bash
 sudo usermod -a -G dialout $USER
 ```
    2. **Important**: You must log out and log back in (or restart) for this change to take effect.
+
 3. Configure the Board Manager 
+
 The Arduino IDE needs to know how to talk to Seeed Studio hardware. 
    1. Open **File** > **Preferences**. 
    2. In **Additional Boards Manager URLs**, paste these two links: 
@@ -31,6 +35,7 @@ The Arduino IDE needs to know how to talk to Seeed Studio hardware.
       * `esp32` by Espressif Systems 
 
 4. Hardware Selection Guide 
+
 When you are ready to upload your first sketch, select the correct board from the **Tools** > **Board** menu: 
 
 Your Hardware | Select this in Arduino IDE
@@ -42,6 +47,7 @@ Your Hardware | Select this in Arduino IDE
 > 💡 **IMPORTANT:** For the **S3 Sense**, you must go to **Tools** > **PSRAM** and select **OPI PSRAM**. Without this, the camera and microphone will fail to initialize. 
 
 5. Testing the Connection (Blink) 
+
    1. Connect your XIAO to your Ubuntu machine via a high-quality USB-C cable 
    2. Select the port (usually `/dev/ttyACM0`) 
    3. Go to **File** > **Examples** > **01.Basics** > **Blink** 
@@ -55,6 +61,7 @@ If the orange LED on the board starts pulsing, your Ubuntu environment is perfec
 * **Upload fails on S3**? Hold the **B** (Boot) button while plugging it in to force _Bootloader Mode_. 
 
 📚 6. Recommended Libraries 
+
 To run the exercises in this Wiki (especially for the S3 Sense), you will need to install specific libraries. Open the **Library Manager** in Arduino IDE (`Ctrl + Shift + I`) and search for these:
 #### 📷 Vision & Audio (S3 Sense) 
 * ESP32 Camera: Search for `esp32-camera` by Espressif Systems.
