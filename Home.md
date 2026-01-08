@@ -1,5 +1,6 @@
 🏠 Welcome to the Wiki for developers interested in Seeed XIAO Ecosystem 
 Welcome to the central hub for mastering the **Seeed Studio XIAO** series. Whether you are holding the tiny but mighty **SAMD21** or the dual-core powerhouse **ESP32-S3 Sense**, this repository is designed to take you from your first sketch to a fully integrated **IoT Home Automation** solution. 
+
 🚀 The Learning Path 
 Our curriculum is built on the principle of **Modular Growth**. We don't just give you code; we teach you how the hardware thinks.
 1. 🏁 Level One: The Fundamentals 
@@ -15,21 +16,23 @@ Using the specialized features of the Sense and Plus variants.
 3. ☁️ Level Three: Integrated IoT Solutions 
 The final stage where we connect your XIAO to the world. 
 * [IoT Gateway & MQTT](https://www.google.com/search?q=IoT-Gateway): Sending real-time alerts to your Ubuntu-based Home Broker
-* [Deep Sleep Optimization](https://www.google.com/search?q=Deep-Sleep-Integration): Making your Home Automation sensors run for months on a single battery
+* [Deep Sleep Optimization](https://www.google.com/search?q=Deep-Sleep-Integration): Making your Home Automation sensors run for months on a single battery 
+
 🛠️ Hardware Supported in this Wiki 
 Board | Core | Best For...
 -- | -- | --
 **ESP32-S3 Sense** | Dual-core + Camera/Mic | AI Vision, Voice Recording, Security.
 **ESP32-S3 Plus** | Dual-core + Extra Pins | Complex robotics, Multiple sensors.
-**SAMD21** | ARM Cortex-M0+ | Ultra-low power, simple logic, education.
+**SAMD21** | ARM Cortex-M0+ | Ultra-low power, simple logic, education. 
 
 🏛️ Our Design Philosophy: Stepwise Refinement 
 Every exercise in this Wiki follows a professional standard: 
 1. **Readability**: No "magic numbers"—we use modular header files for pin mapping. 
 2. **Security**: Private credentials stay in secrets.h, keeping your network safe.
 3. **Efficiency**: We prioritize VGA over UXGA and Deep Sleep over constant polling to respect hardware limits. 
+ 
 🤝 Community & Contribution 
-This is a living repository! If you have optimized a sketch or found a new way to use the XIAO in your home, check out our [Contribution Guide](https://www.google.com/search?q=Contribution-Guide) and join the [Discussions](https://www.google.com/search?q=https://github.com/baqwas/xiao/discussions).
+This is a living repository! If you have optimized a sketch or found a new way to use the XIAO in your home, check out our [Contribution Guide](https://www.google.com/search?q=Contribution-Guide) and join the [Discussions](https://www.google.com/search?q=https://github.com/baqwas/xiao/discussions). 
 💡 Getting Started Right Now 
 If you have an **ESP32-S3 Sense** in your hand, we recommend starting with the [Stepwise Refinement Documentation](https://www.google.com/search?q=Stepwise-Refinement) to see how we structure our professional IoT code.
 
