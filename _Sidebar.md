@@ -23,6 +23,7 @@
 * [Expansion: S3 Plus I/O](https://www.google.com/search?q=S3-Plus-IO) 
 
 ### 🔴 Level 3: IoT & Automation 
+* [Introduction to BLE](ESP32‐S3‐BLE‐Introduction) 
 * [Deep Sleep & Power Management](https://www.google.com/search?q=Deep-Sleep-Integration) 
 * [MQTT Gateway (LAN Alerting)](https://www.google.com/search?q=IoT-Gateway) 
 * [Home Automation Solutions](https://www.google.com/search?q=Home-Automation) 
