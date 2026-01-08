@@ -1,0 +1,1 @@
+Pinout diagrams for the three boards
