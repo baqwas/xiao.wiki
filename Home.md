@@ -48,9 +48,10 @@ The final stage where we connect your XIAO to the world.
 ## 🛠️ Hardware Supported in this Wiki 
 Board | Core | Best For...
 -- | -- | --
-**ESP32-S3 Sense** | Dual-core + Camera/Mic | AI Vision, Voice Recording, Security.
-**ESP32-S3 Plus** | Dual-core + Extra Pins | Complex robotics, Multiple sensors.
-**SAMD21** | ARM Cortex-M0+ | Ultra-low power, simple logic, education. 
+**ESP32-S3** | Dual-core | Basic 
+**ESP32-S3 Sense** | Dual-core + Camera/Mic | AI Vision, Voice Recording, Security 
+**ESP32-S3 Plus** | Dual-core + Extra Pins | Complex robotics, Multiple sensors 
+**SAMD21** | ARM Cortex-M0+ | Ultra-low power, simple logic, education 
 
 ## 🏛️ Our Design Philosophy: Stepwise Refinement 
 Every exercise in this Wiki follows a professional standard: 
@@ -64,12 +65,3 @@ This is a living repository! If you have optimized a sketch or found a new way t
 ### 💡 Getting Started Right Now 
 If you have an **ESP32-S3 Sense** in your hand, we recommend starting with the [Stepwise Refinement Documentation](https://www.google.com/search?q=Stepwise-Refinement) to see how we structure our professional IoT code. 
 
-
-
-
-
-
-General overview of the XIAO S3 family
-* [[Hardware Setup]]
-* [[Project Catalog]]
-* [[Troubleshooting]]
