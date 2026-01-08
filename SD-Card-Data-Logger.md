@@ -41,4 +41,4 @@ Uptime: 5000ms | Status: OK
 Once basic logging is complete, the next step is to add timestamps. To do this, we will need to integrate Wi-Fi to get the current time from the Internet (NTP).
 
 
-[[Home]]
+[[Home]] [[Project Catalog]]
