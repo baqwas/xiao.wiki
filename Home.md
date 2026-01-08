@@ -36,7 +36,25 @@ Every exercise in this Wiki follows a professional standard:
 This is a living repository! If you have optimized a sketch or found a new way to use the XIAO in your home, check out our [Contribution Guide](https://www.google.com/search?q=Contribution-Guide) and join the [Discussions](https://www.google.com/search?q=https://github.com/baqwas/xiao/discussions). 
 
 ### 💡 Getting Started Right Now 
-If you have an **ESP32-S3 Sense** in your hand, we recommend starting with the [Stepwise Refinement Documentation](https://www.google.com/search?q=Stepwise-Refinement) to see how we structure our professional IoT code.
+If you have an **ESP32-S3 Sense** in your hand, we recommend starting with the [Stepwise Refinement Documentation](https://www.google.com/search?q=Stepwise-Refinement) to see how we structure our professional IoT code. 
+
+### 🚀 XIAO Hardware Compatibility Matrix 
+This table helps you choose the right exercise for your specific board. Each feature is matched to the board's native capabilities. 
+
+Feature | SAMD21 | ESP32-S3 | S3 Sense | S3 Plus
+-- | -- | -- | -- | --
+Connectivity | ❌ | [✅ Wi-Fi](https://www.google.com/search?q=IoT-Gateway) |  [✅ Wi-Fi](https://www.google.com/search?q=IoT-Gateway)	| [✅ Wi-Fi](https://www.google.com/search?q=IoT-Gateway) 
+Basic I/O | [✅ Basics](https://www.google.com/search?q=Built-in-Features) | [✅ Basics](https://www.google.com/search?q=Built-in-Features) | [✅ Basics](https://www.google.com/search?q=Built-in-Features) | [✅ Basics](https://www.google.com/search?q=Built-in-Features) 
+Vision | ❌ | ❌ | [✅ Camera](https://www.google.com/search?q=Intrusion-Monitor) | ❌ 
+Audio | ❌ | ❌ | [✅ Mic](https://www.google.com/search?q=Voice-Recorder) | ❌ 
+Storage | ❌ | ❌ | [✅ SD Slot](https://www.google.com/search?q=SD-Card-Logic) | ❌ 
+Automation | [✅ Sleep](https://www.google.com/search?q=Deep-Sleep-Integration) | [✅ Sleep](https://www.google.com/search?q=Deep-Sleep-Integration) | [✅ Sleep](https://www.google.com/search?q=Deep-Sleep-Integration) | [✅ Sleep](https://www.google.com/search?q=Deep-Sleep-Integration) 
+Expansion | [✅ 14 Pins](https://www.google.com/search?q=SAMD21-Basics) | [✅ 11 Pins](https://www.google.com/search?q=ESP32-S3-Basics)	| [✅ 11 Pins](https://www.google.com/search?q=S3-Sense-Basics) | [✅ 40 Pins](https://www.google.com/search?q=S3-Plus-IO) 
+
+
+
+
+
 
 
 General overview of the XIAO S3 family
