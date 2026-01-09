@@ -29,6 +29,10 @@
 * [MQTT Gateway (LAN Alerting)](https://www.google.com/search?q=IoT-Gateway) 
 * [Home Automation Solutions](https://www.google.com/search?q=Home-Automation) 
 
+### 🏠 Level 4: Smart Home
+* [Introduction to MQTT](ESP32-S3-MQTT-Basics)
+* [Home Assistant Integration](Home-Assistant-XIAO)
+
 ### 📖 Documentation Standards 
 * [Stepwise Refinement](https://www.google.com/search?q=Stepwise-Refinement) 
 * [Pin Mapping (Headers)](https://www.google.com/search?q=Header-File-Support) 
