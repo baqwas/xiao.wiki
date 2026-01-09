@@ -44,4 +44,4 @@ To follow all levels in this Wiki, you will need:
 
 ## 🏁 Graduation
 
-Finished all the levels? Check out the [Conclusion & Roadmap](https://www.google.com/search?q=XIAO-S3-Conclusion-Roadmap) for your next big challenge in AI and TinyML.
+Finished all the levels? Check out the [Conclusion & Roadmap](XIAO‐S3‐Conclusion‐Roadmap) for your next big challenge in AI and TinyML.
