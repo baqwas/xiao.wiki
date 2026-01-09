@@ -31,7 +31,7 @@ Bridge the gap between your XIAO and other devices.
 The final integration into professional automation ecosystems. 
 
 * [Introduction to MQTT](https://www.google.com/search?q=ESP32-S3-MQTT-Basics) – The "Chat Room" for your IoT devices. 
-* [Home Assistant Integration](https://www.google.com/search?q=Home-Assistant-XIAO-Integration) – Build your custom dashboard. 
+* [Home Assistant Integration](Home‐Assistant‐XIAO‐Integration) – Build your custom dashboard. 
 
 ### 🛠️ Hardware Requirements 
 
