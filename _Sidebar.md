@@ -31,7 +31,7 @@
 
 ### 🏠 Level 4: Smart Home
 * [Introduction to MQTT](ESP32‐S3‐MQTT‐Basics)
-* [Home Assistant Integration](Home-Assistant-XIAO)
+* [Home Assistant Integration](Home‐Assistant‐XIAO‐Integration)
 
 ### 📖 Documentation Standards 
 * [Stepwise Refinement](https://www.google.com/search?q=Stepwise-Refinement) 
