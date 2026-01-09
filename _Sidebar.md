@@ -30,7 +30,7 @@
 * [Home Automation Solutions](https://www.google.com/search?q=Home-Automation) 
 
 ### 🏠 Level 4: Smart Home
-* [Introduction to MQTT](ESP32-S3-MQTT-Basics)
+* [Introduction to MQTT](ESP32‐S3‐MQTT‐Basics)
 * [Home Assistant Integration](Home-Assistant-XIAO)
 
 ### 📖 Documentation Standards 
