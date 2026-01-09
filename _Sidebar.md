@@ -45,4 +45,6 @@
 ---
 [Quick Start](Landing‐Page) 
 
+[Troubleshooting](XIAO‐S3‐Troubleshooting)
+
 [Conclusion & Roadmap](XIAO‐S3‐Conclusion‐Roadmap) 
