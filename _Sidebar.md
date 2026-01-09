@@ -24,6 +24,7 @@
 
 ### 🔴 Level 3: IoT & Automation 
 * [Introduction to BLE](ESP32‐S3‐BLE‐Introduction) 
+* [Wi-Fi Station Mode](ESP32‐S3‐WiFi‐Station) 
 * [Deep Sleep & Power Management](https://www.google.com/search?q=Deep-Sleep-Integration) 
 * [MQTT Gateway (LAN Alerting)](https://www.google.com/search?q=IoT-Gateway) 
 * [Home Automation Solutions](https://www.google.com/search?q=Home-Automation) 
