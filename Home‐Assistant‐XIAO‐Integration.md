@@ -39,7 +39,7 @@ mqtt:
 
 In your XIAO sketch (from Level 4.1), ensure you are sending the camera frames to the correct topic.
 
-> [!TIP] Since MJPEG streams are heavy for MQTT, it is common to publish a Single JPEG frame every 2 seconds to the topic xiao/camera/stream. This keeps the dashboard responsive without crashing your network. 
+> [!TIP] Since MJPEG streams are heavy for MQTT, it is common to publish a Single JPEG frame every 2 seconds to the topic `xiao/camera/stream`. This keeps the dashboard responsive without crashing your network. 
 
 ```cpp
 // Inside your loop() after capturing a frame (fb)
