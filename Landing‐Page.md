@@ -8,29 +8,29 @@ Welcome to the comprehensive guide for the **Seeed Studio XIAO** ecosystem. This
 
 Get your environment ready and understand the core power of the S3 chip.
 
-* [Ubuntu & IDE Setup](https://www.google.com/search?q=Ubuntu-Setup-and-IDE) – Install drivers and configure Arduino IDE.
-* [Dual-Core Hello](https://www.google.com/search?q=ESP32-S3-Dual-Core-Hello) – Learn to run tasks on both CPU cores simultaneously. 
-* [Interrupts & Sleep](https://www.google.com/search?q=ESP32-S3-Interrupt-Sleep) – Master deep sleep and battery optimization. 
+* [Ubuntu & IDE Setup](Ubuntu-Setup-and-IDE) – Install drivers and configure Arduino IDE.
+* [Dual-Core Hello](ESP32-S3-Dual-Core-Hello) – Learn to run tasks on both CPU cores simultaneously. 
+* [Interrupts & Sleep](ESP32-S3-Interrupt-Sleep) – Master deep sleep and battery optimization. 
 
 ### Phase 2: Multimedia & Storage 
 
 Turn on the "eyes" and "memory" of your device. 
 
-* [Camera Web Server](https://www.google.com/search?q=ESP32-S3-Camera-WebServer) – Stream live video to your browser.
-* [Saving Images to SD Card](https://www.google.com/search?q=ESP32-S3-SD-Card-Storage) – Capture and store photos locally. 
+* [Camera Web Server](ESP32-S3-Camera-WebServer) – Stream live video to your browser.
+* [Saving Images to SD Card](ESP32-S3-SD-Card-Storage) – Capture and store photos locally. 
 
 ### Phase 3: Connectivity 
 
 Bridge the gap between your XIAO and other devices. 
 
-* [Introduction to BLE](https://www.google.com/search?q=ESP32-S3-BLE-Introduction) – Send data to your smartphone. 
-* [Wi-Fi Station Mode](https://www.google.com/search?q=ESP32-S3-WiFi-Station) – Connect to the internet to talk to APIs. 
+* [Introduction to BLE](ESP32-S3-BLE-Introduction) – Send data to your smartphone. 
+* [Wi-Fi Station Mode](ESP32-S3-WiFi-Station) – Connect to the internet to talk to APIs. 
 
 ### Phase 4: Smart Home Mastery 
 
 The final integration into professional automation ecosystems. 
 
-* [Introduction to MQTT](https://www.google.com/search?q=ESP32-S3-MQTT-Basics) – The "Chat Room" for your IoT devices. 
+* [Introduction to MQTT](ESP32‐S3‐MQTT‐Basics) – The "Chat Room" for your IoT devices. 
 * [Home Assistant Integration](Home‐Assistant‐XIAO‐Integration) – Build your custom dashboard. 
 
 ### 🛠️ Hardware Requirements 
