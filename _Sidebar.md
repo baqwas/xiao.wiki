@@ -37,7 +37,7 @@
 
 ### 📖 Documentation Standards 
 * [Stepwise Refinement](https://www.google.com/search?q=Stepwise-Refinement) 
-* [Pin Mapping (Headers)](https://www.google.com/search?q=Header-File-Support) 
+* [Pin Mapping (Headers)](Pin‐mapping) 
 * [Architecture Report](https://www.google.com/search?q=Architecture-Report) 
 
 ### 🤝 Project Meta 
