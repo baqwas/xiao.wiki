@@ -20,7 +20,7 @@
 * [Vision: Intrusion Monitor](https://www.google.com/search?q=Intrusion-Monitor) 
 * [Audio] 
   * [Voice Recorder](https://www.google.com/search?q=Voice-Recorder) 
-  * [Voice Activated Recorder](* [Audio: Voice Recorder](https://www.google.com/search?q=Voice-Recorder) ) 
+  * [Voice Activated Recorder](ESP32‐S3‐Voice‐Activated‐Recorder‐Basic) 
 * [Storage: SD Card Logic](https://www.google.com/search?q=SD-Card-Logic) 
 * [Expansion: S3 Plus I/O](https://www.google.com/search?q=S3-Plus-IO) 
 
