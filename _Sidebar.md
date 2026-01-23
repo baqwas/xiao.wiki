@@ -34,7 +34,7 @@
 * [MQTT Gateway (LAN Alerting)](https://www.google.com/search?q=IoT-Gateway) 
 * [Home Automation Solutions](https://www.google.com/search?q=Home-Automation) 
 * [Technical Reference]
-  *[Adaptive Math & SNR](Mathematical‐Signal‐Logic)
+  * [Adaptive Math & SNR](Mathematical‐Signal‐Logic)
 
 ### 🏠 Level 4: Smart Home
 * [Introduction to MQTT](ESP32‐S3‐MQTT‐Basics)
