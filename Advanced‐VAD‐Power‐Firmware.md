@@ -7,16 +7,16 @@ Today's development transitioned the XIAO ESP32-S3 from a standard "Always-On" s
 
 The core of our power savings relies on the **Duty Cycle** (D), which is the ratio of active time to sleep time.
 
-The average current consumption ($I_(avg)$​) is calculated as: 
+The average current consumption ($I_{avg}$​) is calculated as: 
 
 $$
-I_(avg)​=(I_(awake)​×D)+(I_(sleep)​×(1−D))
+I_{avg}​=(I_{awake}​×D)+(I_{sleep}​×(1−D))
 $$
 
 Where D is defined by: 
 
 $$
-D=Tawake​+Tsleep​Tawake​​
+D=_frac{T_{awake}{T_{awake}​+T_{sleep}}​​
 $$
 
 ### 🛰 Remote Reporting (MQTT)
