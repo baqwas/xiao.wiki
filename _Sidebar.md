@@ -33,6 +33,7 @@
   * [⚡︎ Adaptive VAD & Power Ops](Advanced‐VAD‐Power‐Firmware)
 * [MQTT Gateway (LAN Alerting)](https://www.google.com/search?q=IoT-Gateway) 
 * [Home Automation Solutions](https://www.google.com/search?q=Home-Automation) 
+* [Technical Reference](Mathematical‐Signal‐Logic)
 
 ### 🏠 Level 4: Smart Home
 * [Introduction to MQTT](ESP32‐S3‐MQTT‐Basics)
