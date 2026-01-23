@@ -16,7 +16,7 @@ $$
 Where D is defined by: 
 
 $$
-D=_frac{T_{awake}}{T_{awake}​+T_{sleep}}​​
+D=\frac{T_{awake}}{T_{awake}​+T_{sleep}}​​
 $$
 
 ### 🛰 Remote Reporting (MQTT)
