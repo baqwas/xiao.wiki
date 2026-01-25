@@ -40,7 +40,7 @@ Our approach uses **Stepwise Refinement**. Each milestone freezes a "known good"
 
 ### [Milestone 4] 📡 RF Integrity (Wi-Fi + MQTT)
 
-**File:** `camera_wifi_mqtt_rigor.ino`
+**File:** `camera_wifi_mqtt.ino`
 
 * **Core Objective:** Audit image signal integrity against RF interference.
 * **Verification:** Transmitting MQTT heartbeats during the camera's analog-to-digital conversion phase.
