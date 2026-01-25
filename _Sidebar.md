@@ -15,15 +15,17 @@
 * [Standard Built-in Features](https://www.google.com/search?q=Built-in-Features) 
 
 ### 🟡 Level 2: Multimedia 
-* [Camera Web Server](ESP32‐S3‐Camera‐WebServer)
-* [Saving Images to SD Card](ESP32‐S3‐SD‐Card_Storage)
+* [📷 Camera]
+  * [Camera Web Server](ESP32‐S3‐Camera‐WebServer) 
+  * [Camera Validation Suite](Camera‐Validation‐Suite) 
+* [Saving Images to SD Card](ESP32‐S3‐SD‐Card_Storage) 
 * [Vision: Intrusion Monitor](https://www.google.com/search?q=Intrusion-Monitor) 
 * Microphone 
   * [Voice Recorder](https://www.google.com/search?q=Voice-Recorder) 
   * [Voice Activated Recorder](ESP32‐S3‐Voice‐Activated‐Recorder‐Basic) 
   * **🎤 Audio Diagnostics** 
     * [PDM Visualizer](High‐Sensitivity‐PDM‐Microphone‐Visualizer)
-* [Storage: SD Card Logic](https://www.google.com/search?q=SD-Card-Logic) 
+* [💾 Storage: SD Card Logic](https://www.google.com/search?q=SD-Card-Logic) 
 * [Expansion: S3 Plus I/O](https://www.google.com/search?q=S3-Plus-IO) 
 
 ### 🔴 Level 3: IoT & Automation 
