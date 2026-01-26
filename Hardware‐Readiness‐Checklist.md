@@ -28,4 +28,4 @@ Symptom | Probable Cause | Corrective Action
 "WiFi Timeout" | Signal/Credentials | Verify WIFI_SSID and check antenna.
 "No Serial Port" | Bootloader | Quickly Double-Click the "R" (Reset) button.
 
-> [[!Note]]: This hardware audit suite is designed for professional deployment. Ensure all DMA (Direct Memory Access) and VSYNC timing checks pass before proceeding to secondary software development.
+> [[!Note]]: This hardware audit suite is designed for reliable deployment. Ensure all DMA (Direct Memory Access) and VSYNC timing checks pass before proceeding to secondary software development.
