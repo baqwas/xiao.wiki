@@ -16,6 +16,7 @@
 
 ### 🟡 Level 2: Multimedia 
 * 📷 Camera
+  * [Hardware Readiness Checklist](Hardware‐Readiness‐Checklist)
   * [Camera Web Server](ESP32‐S3‐Camera‐WebServer) 
   * [Camera Validation Suite](Camera‐Validation‐Suite) 
 * [Saving Images to SD Card](ESP32‐S3‐SD‐Card_Storage) 
