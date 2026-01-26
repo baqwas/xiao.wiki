@@ -1,5 +1,5 @@
 # 🛠️ Hardware Readiness Checklist 
-Before you upload the `camera_hello.ino` sketch, ensure your station meets these requirements. Skipping even one of these steps is the #1 cause of "Failed to Init" errors. 
+Before you upload the `camera_hello.ino` sketch, ensure your ESP32-S3 Sense hardware meets these requirements. Skipping even one of these steps is the #1 cause of "Failed to Init" errors. 
 ## 📦 Physical Assembly Checklist 
 * [ ] **Board Alignment**: Align the **Sense Expansion Board** (top) with the **XIAO ESP32-S3** (bottom). Press firmly until the pins are fully seated with no visible gap. 
 * [ ] **Camera Ribbon Cable**: Open the black locking bar on the DVP connector. Insert the gold-fingered ribbon cable _perfectly straight_. Snap the bar down to lock. 
