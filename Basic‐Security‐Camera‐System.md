@@ -14,27 +14,27 @@ To ensure reliability and pass professional audits, the following architectural 
 
 ```mermaid
 graph TD
-    %% Define the start and setup phases
-    A[🚀 Start: Power On] --&gt; B[💾 Initialize SPI &amp; SD Card]
-    B --&gt; C[📷 Setup Camera: FB_IN_PSRAM]
-    C --&gt; D[🌐 Connect WiFi &amp; Sync NTP]
-    D --&gt; E[🏁 Start Web Server &amp; MQTT]
+    %% Define the start and setup phases with Quoted Strings
+    A["🚀 Start: Power On"] --> B["💾 Initialize SPI & SD Card"]
+    B --> C["📷 Setup Camera: FB_IN_PSRAM"]
+    C --> D["🌐 Connect WiFi & Sync NTP"]
+    D --> E["🏁 Start Web Server & MQTT"]
     
     %% The main loop and branching logic
-    E --&gt; F{🔄 Main Loop}
-    F --&gt; G[🌍 Handle Web Requests]
-    F --&gt; H{🏃 Motion Detected?}
+    E --> F{"🔄 Main Loop"}
+    F --> G["🌍 Handle Web Requests"]
+    F --> H{"🏃 Motion Detected?"}
     
     %% Action path for motion detection
-    H -- Yes --&gt; I[🧹 Maintain Storage: Check 90%]
-    I --&gt; J[📸 Capture &amp; Save to SD]
-    J --&gt; K[📡 Publish MQTT Alert]
-    K --&gt; L[⏳ Wait for PIR Reset]
-    L --&gt; F
+    H -- "Yes" --> I["🧹 Maintain Storage: Check 90%"]
+    I --> J["📸 Capture & Save to SD"]
+    J --> K["📡 Publish MQTT Alert"]
+    K --> L["⏳ Wait for PIR Reset"]
+    L --> F
     
     %% Default path
-    H -- No --&gt; F
-    G --&gt; F
+    H -- "No" --> F
+    G --> F
 ```
 
 ## 🌐 Web Interface & User Parameters 
