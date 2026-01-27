@@ -51,3 +51,40 @@ JPEG Quality | Compression level (12 = high compression) | 12
 ## 💾 Storage Management Policy 
 
 To prevent runtime crashes during write operations, the maintainStorage() function calculates the ratio of used bytes to total bytes on the SD card. If the limit is reached, it identifies the oldest file by name (relying on the YYYYMMDD timestamp format) and deletes it to make space for the new capture. 
+
+## 🔄 System State Machine: Monitoring & Power Logic
+
+This diagram uses the quoted syntax to ensure compatibility with your wiki parser while handling emojis and complex descriptions.
+
+```mermaid
+stateDiagram-v2
+    [*] --> "🔄 INITIALIZING": Power On
+    "🔄 INITIALIZING" --> "📡 IDLE MONITORING": Setup Success
+    
+    state "📡 IDLE MONITORING" {
+        [*] --> "🔍 Sensing PIR"
+        "🔍 Sensing PIR" --> "👂 Sensing Mic": Continuous Loop
+        "👂 Sensing Mic" --> "🔍 Sensing PIR"
+    }
+
+    "📡 IDLE MONITORING" --> "📸 ACTIVE CAPTURE": PIR High or Loud Noise
+    
+    state "📸 ACTIVE CAPTURE" {
+        direction LR
+        "🧹 Maintenance" --> "🖼️ Capture"
+        "🖼️ Capture" --> "💾 Write to SD"
+        "💾 Write to SD" --> "📡 MQTT Publish"
+    }
+
+    "📸 ACTIVE CAPTURE" --> "⏳ COOLDOWN": Task Complete
+    "⏳ COOLDOWN" --> "📡 IDLE MONITORING": PIR Clear & Timer Reset
+    
+    "📡 IDLE MONITORING" --> "🛠️ SELF-HEALING": DMA/I2S Timeout
+    "🛠️ SELF-HEALING" --> "📡 IDLE MONITORING": Peripheral Restart
+```
+
+## 📘 Logic Breakdown for Your Wiki 
+* **IDLE MONITORING**: This is the _sleep-like_ state where the CPU primarily polls the **PIR sensor** on GPIO 1 and the **I2S microphone**. By using non-blocking calls, the web server remains responsive during this phase. 
+* **ACTIVE CAPTURE**: Triggered by motion or audio. The system transitions to high-performance mode to utilize the **OPI PSRAM** for frame buffering. 
+* **MAINTENANCE**: Before saving a new file, the system audits the SD card usage to ensure it remains below the **90% capacity threshold**. 
+* **SELF-HEALING**: A specialized state to recover from the FB-OVF or I2S hangs identified in earlier audits. If a peripheral becomes non-responsive, the software attempts to restart the channel before a hardware watchdog forces a full reboot. 
