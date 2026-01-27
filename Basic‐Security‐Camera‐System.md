@@ -58,29 +58,36 @@ This diagram uses the quoted syntax to ensure compatibility with your wiki parse
 
 ```mermaid
 stateDiagram-v2
-    [*] --> "🔄 INITIALIZING": Power On
-    "🔄 INITIALIZING" --> "📡 IDLE MONITORING": Setup Success
+    %% Define state IDs with Quoted Labels to prevent Parse Errors
+    state "🔄 INITIALIZING" as INIT
+    state "📡 IDLE MONITORING" as IDLE
+    state "📸 ACTIVE CAPTURE" as ACTIVE
+    state "⏳ COOLDOWN" as COOLDOWN
+    state "🛠️ SELF-HEALING" as RECOVER
+
+    [*] --> INIT: Power On
+    INIT --> IDLE: Setup Success
     
-    state "📡 IDLE MONITORING" {
-        [*] --> "🔍 Sensing PIR"
-        "🔍 Sensing PIR" --> "👂 Sensing Mic": Continuous Loop
-        "👂 Sensing Mic" --> "🔍 Sensing PIR"
+    state IDLE {
+        [*] --> Sensing_PIR
+        Sensing_PIR --> Sensing_Mic: Loop
+        Sensing_Mic --> Sensing_PIR: Loop
     }
 
-    "📡 IDLE MONITORING" --> "📸 ACTIVE CAPTURE": PIR High or Loud Noise
+    IDLE --> ACTIVE: PIR High / Loud Noise
     
-    state "📸 ACTIVE CAPTURE" {
+    state ACTIVE {
         direction LR
-        "🧹 Maintenance" --> "🖼️ Capture"
-        "🖼️ Capture" --> "💾 Write to SD"
-        "💾 Write to SD" --> "📡 MQTT Publish"
+        Purge --> Capture
+        Capture --> SaveSD
+        SaveSD --> MQTT
     }
 
-    "📸 ACTIVE CAPTURE" --> "⏳ COOLDOWN": Task Complete
-    "⏳ COOLDOWN" --> "📡 IDLE MONITORING": PIR Clear & Timer Reset
+    ACTIVE --> COOLDOWN: Task Complete
+    COOLDOWN --> IDLE: PIR Clear & Timer Reset
     
-    "📡 IDLE MONITORING" --> "🛠️ SELF-HEALING": DMA/I2S Timeout
-    "🛠️ SELF-HEALING" --> "📡 IDLE MONITORING": Peripheral Restart
+    IDLE --> RECOVER: DMA/I2S Timeout
+    RECOVER --> IDLE: Peripheral Restart
 ```
 
 ## 📘 Logic Breakdown for Your Wiki 
