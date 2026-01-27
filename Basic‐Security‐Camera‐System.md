@@ -1,7 +1,7 @@
 # Basic Security Camera System 
 ## 📘 Overview 
 
-The firmware transforms the XIAO ESP32-S3 Sense into an autonomous security camera. It utilizes the onboard PIR sensor for motion detection , captures high-definition images to a microSD card , and serves those images via a built-in web server. It also communicates events to a broader home automation network via MQTT. 
+The sketch transforms the XIAO ESP32-S3 Sense into an autonomous security camera. It utilizes the onboard PIR sensor for motion detection , captures high-definition images to a microSD card , and serves those images via a built-in web server. It also communicates events to a broader home automation network via MQTT. 
 ## 🛠 System Architecture & Remediation 
 To ensure reliability and pass professional audits, the following architectural fixes were implemented to resolve **Frame Buffer Overflow** (FB-OVF): 
 
