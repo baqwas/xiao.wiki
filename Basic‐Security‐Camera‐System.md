@@ -54,8 +54,6 @@ To prevent runtime crashes during write operations, the maintainStorage() functi
 
 ## 🔄 System State Machine: Monitoring & Power Logic
 
-This diagram uses the quoted syntax to ensure compatibility with your wiki parser while handling emojis and complex descriptions.
-
 ```mermaid
 stateDiagram-v2
     %% Define state IDs with Quoted Labels to prevent Parse Errors
