@@ -44,6 +44,7 @@
 * [Home Assistant Integration](Home‐Assistant‐XIAO‐Integration)
 * 🚨 Security Solutions 
   * [🌱 Basic](Basic‐Security‐Camera‐System)
+  * [🛡️ Camera Capture](Camera‐Capture‐Frame)
 
 ### 📖 Documentation Standards 
 * [Stepwise Refinement](https://www.google.com/search?q=Stepwise-Refinement) 
