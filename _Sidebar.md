@@ -7,6 +7,7 @@
 ### 🟢 Level 1: Basics 
 * **ESP32-S3 Series**
   * [Dual-Core Hello](ESP32-S3-Dual-Core-Hello)
+  * [✨ LED Show](Adaptive‐Dual‐Core‐LED‐Alchemy)
   * [Interrupts & Sleep](ESP32‐S3‐Interrupt‐Sleep)
 * **SAMD21 Series**
   * [GPIO Basics](SAMD21-Basics)
