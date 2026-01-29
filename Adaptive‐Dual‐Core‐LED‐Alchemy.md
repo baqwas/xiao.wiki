@@ -60,14 +60,47 @@ Even with the best "alchemy," hardware issues can occasionally break the flow of
      * **The Cause**: Interference on the PDM clock line. 
      * **The Fix**: Keep the wiring between the XIAO and the LED strip away from the top of the XIAO board where the microphone is located. The high-speed data signals of the LEDs can sometimes "leak" into the mic's sensitive analog-to-digital stage. 
 ### ⚡ Power & Voltage Drops 
-⚠️ LEDs turn orange or red at the end of the strip:
-
-    The Cause: Voltage drop. 5V strips lose energy as the distance from the power source increases.
-
-    The Fix: Inject 5V power at both ends of the strip. For the XIAO S3, ensure you are powering via the 5V pin, not just the 3.3V pin, as the latter cannot provide enough current for 24+ LEDs at full brightness.
 
 ⚠️ XIAO S3 reboots when the "Ecstasy Glitter" triggers:
 
     The Cause: Current spikes. When many LEDs turn white (Glitter) at high brightness, they pull significant current. This can cause a "brownout" where the ESP32's voltage dips below the stable threshold.
 
     The Fix: 1. Add a 1000µF capacitor across the 5V and GND lines near the strip. 2. Lower the BRIGHTNESS define in the header. 3. Use an external 5V 2A power supply instead of the USB port.
+🖥️ Software & Core Watchdogs
+
+    ⚠️ Serial Monitor shows "Watchdog Timer Timeout":
+
+        The Cause: Core 0 (the LED core) is working too hard without a break. FastLED.show() can sometimes take too long, preventing the background system tasks from running.
+
+        The Fix: The current sketch uses vTaskDelay(), which is "non-blocking" and allows the watchdog to reset. Avoid using delay() inside the LedTask.
+
+    ⚠️ Code won't compile (FastLED errors):
+
+        The Cause: Version mismatch. The ESP32-S3 requires FastLED version 3.5.0 or higher for full compatibility with the LX7 architecture.
+
+        The Fix: Update your library via the Arduino Library Manager.
+
+## 🔍 Quick Validation Check
+
+If you are unsure if the hardware is working, use this hierarchy. Check:
+
+* **Serial Plotter**: If `micPeakToPeak` is always 0, it's a Mic/I2S issue. 
+* **5V Pin**: Measure with a multimeter. If it's below 4.7V, it's a Power issue. 
+* **Data Pin**: Ensure the strip is connected to `D5` as defined.
+
+## 🌈 Best Practices: Protecting the First LED
+
+The first LED in your strip is the most vulnerable. It acts as the "gatekeeper" for all incoming data and power spikes. Follow these steps to ensure your Sufi-Sense hardware lasts for years.
+🛡️ The Data Line Resistor 
+* **What to do**: Place a **220Ω** to **470Ω** resistor inline between the XIAO **D5** pin and the DIN (Data In) of the LED strip. 
+* **Why**: The XIAO S3 outputs a very fast digital signal. This resistor suppresses "ringing" (voltage reflections) and protects the first LED from being fried by voltage spikes if the strip is powered on before the controller.
+
+### ⚡ The Power Capacitor 
+* **What to do**: Place a large electrolytic capacitor (**1000µF, 6.3V** or higher) across the `+5V` and `GND` pins at the beginning of the LED strip. 
+* **Why**: This acts as a _buffer_ for the power supply. When the **Glitter** ✨ triggers, the sudden demand for current can cause a voltage dip; the capacitor provides that extra _oomph_ to keep the XIAO from rebooting.
+
+### 🔌 Power Sequencing Rule
+
+* **The Rule**: Always connect **Ground** (GND) first, and disconnect it last.
+* **Pro Tip**: Never plug a "hot" 5V power supply into a strip that is already connected to your XIAO via the data pin. This can cause the current to find a path through the data line, instantly killing the first LED.
+
